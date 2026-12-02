@@ -33,6 +33,6 @@ footer{text-align:center;padding:22px 16px 100px;color:#5b6b7c;font-size:14px}
 @media(min-width:640px){.feat ul{grid-template-columns:1fr 1fr}.feat .wa{display:inline-flex;width:auto}.feat{padding:28px}}
 .plats{display:grid;grid-template-columns:1fr;gap:14px;max-width:640px;margin:0 auto}
 .plat{margin:0;background:#fff;border:1px solid #e2e8f0;border-radius:10px;overflow:hidden;aspect-ratio:auto}
-.plat img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 20%;display:block;height:auto}
+.plat img{width:100%;height:auto;display:block}
 .plat figcaption{padding:10px 12px;font-size:14px;font-weight:600;text-align:center}
 @media(min-width:640px){.plats{grid-template-columns:1fr 1fr;max-width:900px}}
